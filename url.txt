@@ -1,0 +1,8 @@
+jawaban ans1 & ans2
+https://www.loom.com/share/9b55e68d7fda483580debab52cf23fd7
+
+ans1: login dengan fiber dan redis
+ans2: pencarian artikel dengan qdrant
+
+record dari awal.
+https://www.loom.com/share/fc7541821f1d481d8864357bc1024c35
